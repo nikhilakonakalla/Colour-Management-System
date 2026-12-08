@@ -44,4 +44,4 @@ Create a MySQL database named `colourdb` and configure your database connection 
 
 Konakalla Nikhila
 
-GitHub: https://github.com/8096-1132-68
+GitHub: https://github.com/nikhilakonakalla
