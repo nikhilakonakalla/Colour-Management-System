@@ -24,6 +24,16 @@ The Colour Management System allows users to add, view, update, and delete colou
 - Update existing colour details
 - Delete colour records
 - Store and retrieve data using MySQL
+- 
+## Screenshots
+### Colour List
+![Colour List](colour-list.png)
+### Add Colour
+![Add Colour](add-colour.png)
+### Edit Colour
+![Edit Colour](edit-colour.png)
+### Delete Colour
+![Delete Colour](delete-colour.png)
 
 ## Project Architecture
 
